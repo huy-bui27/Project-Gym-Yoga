@@ -1,0 +1,63 @@
+.coming-soon-section {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    background-image: url('https://lh3.googleusercontent.com/CX24qHHRFxQl5E7TfGIhZmQmEkGxDZc7BiqzDtIVks0g9wEb6Mhpy7Lf5oxMIL8P2F7uwv6-jID-nStwaBA4LC6ih737bxI0=w1920');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.coming-soon-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* overlay để text nổi bật */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.coming-soon-content h1 {
+    font-size: 7rem;
+    font-weight: 1000;
+    color: #fff;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    padding-bottom: 100px;
+}
+
+.coming-soon-content p {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: 500;
+}
+
+
+@media (max-width: 991px) {
+    .coming-soon-content h1 {
+        font-size: 4rem;
+    }
+
+    .coming-soon-content p {
+        font-size: 1.2rem;
+    }
+}
+
+
+@media (max-width: 575px) {
+    .coming-soon-section {
+        height: 500px;
+    }
+
+    .coming-soon-content h1 {
+        font-size: 3rem;
+    }
+
+    .coming-soon-content p {
+        font-size: 1rem;
+    }
+}

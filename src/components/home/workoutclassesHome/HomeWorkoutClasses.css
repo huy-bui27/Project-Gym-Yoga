@@ -1,0 +1,112 @@
+.home-workout-section {
+    background-color: #000;
+    color: #fff;
+    padding: 100px 200px;
+    text-align: center;
+    font-family: 'Barlow Condensed', sans-serif;
+}
+
+.home-workout-title {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.home-workout-subtitle {
+    font-size: 22px;
+    margin-bottom: 60px;
+}
+
+.home-workout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.home-workout-card {
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.home-workout-icon {
+    font-size: 90px;
+    color: #ff4d30;
+    margin-bottom: 20px;
+}
+
+.home-workout-card-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.home-workout-card-desc {
+    font-size: 14px;
+    line-height: 1.4;
+    color: #f1f1f1;
+    display: grid;
+    justify-items: start;
+}
+
+@media (max-width: 768px) {
+    .home-workout-title {
+        font-size: 40px;
+    }
+
+    .home-workout-subtitle {
+        font-size: 18px;
+    }
+
+    .home-workout-icon {
+        font-size: 80px;
+    }
+
+    .home-workout-card-title {
+        font-size: 22px;
+    }
+
+    .home-workout-card-desc {
+        font-size: 16px;
+    }
+
+    .home-workout-section {
+        padding: 80px 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-workout-title {
+        font-size: 32px;
+    }
+
+    .home-workout-subtitle {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+
+    .home-workout-grid {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .home-workout-card {
+        max-width: 90%;
+    }
+
+    .home-workout-icon {
+        font-size: 60px;
+    }
+
+    .home-workout-card-title {
+        font-size: 20px;
+    }
+
+    .home-workout-card-desc {
+        font-size: 14px;
+    }
+
+    .home-workout-section {
+        padding: 60px 20px;
+    }
+}

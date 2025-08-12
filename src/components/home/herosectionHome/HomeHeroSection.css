@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+.home-hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url('https://ptfitness.vn/wp-content/uploads/2022/09/phong-gym-khach-san-resort-phu-my-hung.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+.home-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.home-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+.home-hero-subtitle {
+    font-size: 28px;
+    color: #ff3c20;
+    letter-spacing: 6px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.home-hero-title {
+    font-size: 100px;
+    font-weight: 900;
+    letter-spacing: 10px;
+    color: white;
+    margin-bottom: 25px;
+    line-height: 1.1;
+}
+
+.home-hero-description {
+    font-size: 22px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-hero-button {
+    padding: 16px 24px;
+    font-size: 18px;
+    background-color: #fb614b;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.home-hero-button:hover {
+    background-color: #e7331c;
+}
+
+@keyframes fadeSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-slide {
+    animation: fadeSlide 1s ease-out forwards;
+    opacity: 0;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 0.8s; }
+
+@media (max-width: 1024px) {
+    .home-hero-title {
+        font-size: 72px;
+        letter-spacing: 6px;
+    }
+
+    .home-hero-subtitle {
+        font-size: 22px;
+    }
+
+    .home-hero-description {
+        font-size: 18px;
+    }
+
+    .home-hero-button {
+        font-size: 16px;
+        padding: 12px 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .home-hero-title {
+        font-size: 50px;
+        letter-spacing: 4px;
+    }
+
+    .home-hero-subtitle {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .home-hero-description {
+        font-size: 16px;
+    }
+
+    .home-hero-button {
+        padding: 10px 24px;
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,120 @@
+.home-coach-section {
+    background-color: #000;
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.home-coach-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-coach-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.home-coach-subtitle {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+.home-coach-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.home-coach-card {
+    width: 260px;
+    background: #fff;
+    color: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.3s ease-in-out;
+}
+.home-coach-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 69, 0, 0.5);
+}
+.home-show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.home-coach-content {
+    margin-bottom: 15px;
+}
+
+.home-coach-name {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.home-coach-role {
+    font-size: 14px;
+    color: orangered;
+    font-weight: 500;
+}
+
+.home-coach-img img {
+    width: 100%;
+    border-radius: 10px;
+    height: auto;
+    object-fit: cover;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+    .home-coach-title {
+        font-size: 36px;
+    }
+
+    .home-coach-subtitle {
+        font-size: 18px;
+    }
+
+    .home-coach-card {
+        width: 45%;
+    }
+    .home-coach-card:hover {
+        transform: translateY(-12px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        background-color: rgba(255, 255, 255, 0.15);
+        border: 2px solid rgba(255, 69, 0, 0.5);
+    }
+}
+
+@media (max-width: 767px) {
+    .home-coach-title {
+        font-size: 28px;
+    }
+
+    .home-coach-subtitle {
+        font-size: 14px;
+    }
+
+    .home-coach-card {
+        width: 90%;
+    }
+
+    .home-coach-list {
+        gap: 20px;
+    }
+    .home-coach-card:hover {
+        transform: translateY(-12px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        background-color: rgba(255, 255, 255, 0.15);
+        border: 2px solid rgba(255, 69, 0, 0.5);
+    }
+}

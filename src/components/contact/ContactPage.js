@@ -1,0 +1,10 @@
+import ContactSection from "./contactsection/ContactSection";
+
+function ContactPage() {
+    return (
+        <div>
+            <ContactSection/>
+        </div>
+    );
+}
+export default ContactPage;

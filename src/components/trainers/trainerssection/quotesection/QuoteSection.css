@@ -1,0 +1,22 @@
+.quote-section {
+    background-color: #f44336;
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.quote-text {
+    color: white;
+    font-size: 32px;
+    font-weight: 500;
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.quote-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid white;
+}

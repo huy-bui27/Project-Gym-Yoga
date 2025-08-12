@@ -1,0 +1,90 @@
+.trainers-section {
+    padding: 80px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.trainers-header {
+    margin-bottom: 50px;
+}
+
+.trainers-subtitle {
+    color: #e21818;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.trainers-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #111;
+    text-transform: uppercase;
+}
+
+.trainers-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
+.trainer-card {
+    background-color: #f9f9f9;
+    border-radius: 20px;
+    padding: 20px;
+    max-width: 320px;
+    transition: transform 0.3s ease;
+}
+
+.trainer-card:hover {
+    transform: translateY(-10px);
+}
+
+.trainer-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 5px solid #eee;
+}
+
+.trainer-name {
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: #111;
+}
+
+.trainer-role {
+    font-family: Lexend, sans-serif ;
+    font-size: 16px;
+    color: #000000;
+}
+
+@media (max-width: 992px) {
+    .trainers-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .trainers-list {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .trainer-name {
+        font-size: 16px;
+    }
+
+    .trainer-role {
+        font-size: 13px;
+    }
+}

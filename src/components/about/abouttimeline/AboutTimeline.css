@@ -1,0 +1,70 @@
+.about-timeline-section {
+    background-color: #000;
+    padding: 60px 100px;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.about-timeline-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.about-timeline-card {
+    flex: 1 1 calc(25% - 40px);
+    min-width: 250px;
+    text-align: left;
+    position: relative;
+}
+
+.about-timeline-icon {
+    color: #e74c3c;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.about-timeline-year {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.about-timeline-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 5px 0 10px;
+    font-family: 'Oswald', sans-serif;
+}
+
+.about-timeline-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+    max-width: 260px;
+}
+
+
+@media (max-width: 1024px) {
+    .about-timeline-container {
+        justify-content: center;
+    }
+
+    .about-timeline-card {
+        flex: 1 1 calc(50% - 40px);
+    }
+}
+
+@media (max-width: 600px) {
+    .about-timeline-card {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+    .about-timeline-text {
+        margin: 0 auto;
+    }
+}

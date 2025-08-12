@@ -1,0 +1,129 @@
+.home-membership-section {
+    background-color: #e7e7e7;
+    padding: 60px 0;
+}
+
+.home-membership-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.home-membership-card {
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.home-membership-card:hover {
+    transform: translateY(-5px);
+}
+
+.home-membership-title {
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.home-membership-price {
+    text-align: center;
+    font-size: 24px;
+    color: #f44336;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.home-membership-price span {
+    font-size: 36px;
+}
+
+.home-membership-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.home-membership-features li {
+    margin-bottom: 12px;
+    position: relative;
+    padding-left: 24px;
+}
+
+.home-membership-features li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #f44336;
+}
+
+.home-membership-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #f44336, #ea4229);
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.home-membership-button:hover {
+    background: linear-gradient(to right, #d32f2f, #c93725);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+    .home-membership-container {
+        gap: 20px;
+    }
+    .home-membership-card {
+        width: 45%;
+        padding: 25px 30px;
+    }
+    .home-membership-title {
+        font-size: 18px;
+    }
+    .home-membership-price {
+        font-size: 22px;
+    }
+    .home-membership-price span {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-membership-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .home-membership-card {
+        width: 100%;
+        padding: 20px;
+    }
+    .home-membership-title {
+        font-size: 16px;
+    }
+    .home-membership-price {
+        font-size: 18px;
+    }
+    .home-membership-price span {
+        font-size: 28px;
+    }
+    .home-membership-button {
+        font-size: 14px;
+    }
+}

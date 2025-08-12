@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import HomePage from './components/home/HomePage';
+import AboutPage from './components/about/AboutPage';
+import TrainersPage from './components/trainers/TrainersPage';
+import ContactPage from './components/contact/ContactPage';
+import ComingSoonPage from './components/coming-soon/ComingSoonPage';
+import Header from './layouts/header/Header';
+import Footer from "./layouts/footer/Footer";
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+        <Router>
+            <Header />
+            <Routes>
+                <Route path="/" element={<HomePage />} />
+                <Route path="/about" element={<AboutPage />} />
+                <Route path="/trainers" element={<TrainersPage />} />
+                <Route path="/contact" element={<ContactPage />} />
+                <Route path="/coming-soon" element={<ComingSoonPage />} />
+            </Routes>
+            <Footer />
+        </Router>
+    );
 }
 
 export default App;
